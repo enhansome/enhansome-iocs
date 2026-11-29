@@ -53,7 +53,7 @@
                 "open_issues": 0,
                 "owner": "eset",
                 "repo": "malware-ioc",
-                "stars": 2002,
+                "stars": 2003,
                 "topics": [
                   "ioc",
                   "malware",
@@ -131,7 +131,7 @@
                 "open_issues": 9,
                 "owner": "Cisco-Talos",
                 "repo": "IOCs",
-                "stars": 300,
+                "stars": 301,
                 "topics": []
               },
               "first_seen": "2026-09-29T01:10:38.366Z"
@@ -236,7 +236,7 @@
                 "id": 1231682626,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T15:00:34Z",
+                "last_commit": "2026-11-28T07:17:37Z",
                 "open_issues": 0,
                 "owner": "cystack",
                 "repo": "stealer-fingerprints",
@@ -362,7 +362,7 @@
                 "open_issues": 27,
                 "owner": "Yara-Rules",
                 "repo": "rules",
-                "stars": 4971,
+                "stars": 4972,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:32:42.236Z"
@@ -541,7 +541,7 @@
                 "open_issues": 0,
                 "owner": "ninoseki",
                 "repo": "mitaka",
-                "stars": 1896,
+                "stars": 1898,
                 "topics": [
                   "chrome-extension",
                   "osint",
@@ -564,7 +564,7 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-01-10T15:02:41Z",
-                "open_issues": 14,
+                "open_issues": 15,
                 "owner": "Neo23x0",
                 "repo": "yarGen",
                 "stars": 1828,
@@ -758,7 +758,7 @@
             "language": null,
             "license": "Apache-2.0",
             "last_commit": "2026-10-30T13:48:16Z",
-            "open_issues": 172,
+            "open_issues": 178,
             "owner": "hslatman",
             "repo": "awesome-threat-intelligence",
             "stars": 10904,
@@ -784,10 +784,10 @@
             "language": null,
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T11:28:53Z",
-            "open_issues": 120,
+            "open_issues": 122,
             "owner": "meirwah",
             "repo": "awesome-incident-response",
-            "stars": 9614,
+            "stars": 9617,
             "topics": [
               "awesome",
               "awesome-list",
@@ -817,7 +817,7 @@
             "open_issues": 6,
             "owner": "pedramamini",
             "repo": "awesome-yara",
-            "stars": 4329,
+            "stars": 4330,
             "topics": [
               "awesome",
               "awesome-list",
@@ -850,7 +850,7 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-11-23T13:57:18Z",
-            "open_issues": 3,
+            "open_issues": 4,
             "owner": "infosecB",
             "repo": "awesome-detection-engineering",
             "stars": 1407,
@@ -871,7 +871,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:26:45.303Z",
+    "last_updated": "2026-11-29T02:29:21.807Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated sources of indicators of compromise, detection signatures and IOC tools.",
@@ -880,7 +880,7 @@
       "language": "Shell",
       "license": "CC0-1.0",
       "last_commit": "2026-10-01T01:37:34Z",
-      "open_issues": 13,
+      "open_issues": 14,
       "owner": "sroberts",
       "repo": "awesome-iocs",
       "stars": 1036,
