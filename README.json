@@ -17,11 +17,11 @@
                 "id": 51743885,
                 "language": "YARA",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-22T11:18:35Z",
+                "last_commit": "2026-11-30T10:35:42Z",
                 "open_issues": 28,
                 "owner": "Neo23x0",
                 "repo": "signature-base",
-                "stars": 3083,
+                "stars": 3085,
                 "topics": [
                   "anti-virus",
                   "dfir",
@@ -131,7 +131,7 @@
                 "open_issues": 9,
                 "owner": "Cisco-Talos",
                 "repo": "IOCs",
-                "stars": 301,
+                "stars": 302,
                 "topics": []
               },
               "first_seen": "2026-09-29T01:10:38.366Z"
@@ -192,9 +192,9 @@
                 "description": "This is the repository for indicators of compromise (IOCs) and other data for threat intelligence articles posted on the Palo Alto Networks Unit 42 website.",
                 "homepage": null,
                 "id": 710458835,
-                "language": "Python",
+                "language": "C++",
                 "license": "Unlicense",
-                "last_commit": "2026-08-05T20:51:19Z",
+                "last_commit": "2026-11-30T20:46:31Z",
                 "open_issues": 0,
                 "owner": "PaloAltoNetworks",
                 "repo": "Unit42-Threat-Intelligence-Article-Information",
@@ -236,7 +236,7 @@
                 "id": 1231682626,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T23:05:35Z",
+                "last_commit": "2026-12-01T09:54:23Z",
                 "open_issues": 0,
                 "owner": "cystack",
                 "repo": "stealer-fingerprints",
@@ -434,7 +434,7 @@
                 "open_issues": 0,
                 "owner": "advanced-threat-research",
                 "repo": "Yara-Rules",
-                "stars": 632,
+                "stars": 631,
                 "topics": [
                   "iocs",
                   "threat-hunting",
@@ -537,11 +537,11 @@
                 "id": 120834196,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-21T03:54:02Z",
+                "last_commit": "2026-12-01T08:57:06Z",
                 "open_issues": 0,
                 "owner": "ninoseki",
                 "repo": "mitaka",
-                "stars": 1898,
+                "stars": 1899,
                 "topics": [
                   "chrome-extension",
                   "osint",
@@ -720,7 +720,7 @@
             "open_issues": 25,
             "owner": "rshipp",
             "repo": "awesome-malware-analysis",
-            "stars": 14480,
+            "stars": 14479,
             "topics": [
               "analysis-framework",
               "automated-analysis",
@@ -758,10 +758,10 @@
             "language": null,
             "license": "Apache-2.0",
             "last_commit": "2026-10-30T13:48:16Z",
-            "open_issues": 180,
+            "open_issues": 181,
             "owner": "hslatman",
             "repo": "awesome-threat-intelligence",
-            "stars": 10909,
+            "stars": 10912,
             "topics": [
               "awesome",
               "awesome-list",
@@ -787,7 +787,7 @@
             "open_issues": 124,
             "owner": "meirwah",
             "repo": "awesome-incident-response",
-            "stars": 9620,
+            "stars": 9623,
             "topics": [
               "awesome",
               "awesome-list",
@@ -817,7 +817,7 @@
             "open_issues": 6,
             "owner": "pedramamini",
             "repo": "awesome-yara",
-            "stars": 4330,
+            "stars": 4329,
             "topics": [
               "awesome",
               "awesome-list",
@@ -850,7 +850,7 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-11-23T13:57:18Z",
-            "open_issues": 4,
+            "open_issues": 5,
             "owner": "infosecB",
             "repo": "awesome-detection-engineering",
             "stars": 1407,
@@ -871,7 +871,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T02:52:21.635Z",
+    "last_updated": "2026-12-01T10:05:39.317Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated sources of indicators of compromise, detection signatures and IOC tools.",
@@ -883,7 +883,7 @@
       "open_issues": 14,
       "owner": "sroberts",
       "repo": "awesome-iocs",
-      "stars": 1036,
+      "stars": 1038,
       "topics": [
         "awesome",
         "awesome-list",
