@@ -21,7 +21,7 @@
                 "open_issues": 28,
                 "owner": "Neo23x0",
                 "repo": "signature-base",
-                "stars": 3085,
+                "stars": 3087,
                 "topics": [
                   "anti-virus",
                   "dfir",
@@ -49,11 +49,11 @@
                 "id": 17713436,
                 "language": "YARA",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-10T14:20:53Z",
+                "last_commit": "2026-12-01T16:02:53Z",
                 "open_issues": 0,
                 "owner": "eset",
                 "repo": "malware-ioc",
-                "stars": 2003,
+                "stars": 2005,
                 "topics": [
                   "ioc",
                   "malware",
@@ -131,7 +131,7 @@
                 "open_issues": 9,
                 "owner": "Cisco-Talos",
                 "repo": "IOCs",
-                "stars": 302,
+                "stars": 303,
                 "topics": []
               },
               "first_seen": "2026-09-29T01:10:38.366Z"
@@ -194,11 +194,11 @@
                 "id": 710458835,
                 "language": "C++",
                 "license": "Unlicense",
-                "last_commit": "2026-11-30T20:46:31Z",
+                "last_commit": "2026-12-02T13:46:25Z",
                 "open_issues": 0,
                 "owner": "PaloAltoNetworks",
                 "repo": "Unit42-Threat-Intelligence-Article-Information",
-                "stars": 123,
+                "stars": 125,
                 "topics": []
               },
               "first_seen": "2026-09-24T23:57:53.413Z"
@@ -236,11 +236,11 @@
                 "id": 1231682626,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T09:54:23Z",
+                "last_commit": "2026-12-02T16:44:11Z",
                 "open_issues": 0,
                 "owner": "cystack",
                 "repo": "stealer-fingerprints",
-                "stars": 23,
+                "stars": 24,
                 "topics": [
                   "cti",
                   "cybersecurity",
@@ -362,7 +362,7 @@
                 "open_issues": 27,
                 "owner": "Yara-Rules",
                 "repo": "rules",
-                "stars": 4973,
+                "stars": 4977,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:32:42.236Z"
@@ -379,11 +379,11 @@
                 "id": 495971687,
                 "language": "YARA",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-23T11:09:17Z",
+                "last_commit": "2026-12-01T11:09:36Z",
                 "open_issues": 6,
                 "owner": "elastic",
                 "repo": "protections-artifacts",
-                "stars": 1522,
+                "stars": 1523,
                 "topics": []
               },
               "first_seen": "2026-09-29T01:10:38.366Z"
@@ -424,7 +424,7 @@
               "description": "YARA rules that accompany Trellix Advanced Threat Research (formerly McAfee ATR) blog posts and investigations.",
               "children": [],
               "repo_info": {
-                "archived": false,
+                "archived": true,
                 "description": "Repository of YARA rules made by Trellix ATR Team",
                 "homepage": null,
                 "id": 151364524,
@@ -541,7 +541,7 @@
                 "open_issues": 0,
                 "owner": "ninoseki",
                 "repo": "mitaka",
-                "stars": 1899,
+                "stars": 1901,
                 "topics": [
                   "chrome-extension",
                   "osint",
@@ -720,7 +720,7 @@
             "open_issues": 25,
             "owner": "rshipp",
             "repo": "awesome-malware-analysis",
-            "stars": 14479,
+            "stars": 14487,
             "topics": [
               "analysis-framework",
               "automated-analysis",
@@ -758,10 +758,10 @@
             "language": null,
             "license": "Apache-2.0",
             "last_commit": "2026-10-30T13:48:16Z",
-            "open_issues": 181,
+            "open_issues": 184,
             "owner": "hslatman",
             "repo": "awesome-threat-intelligence",
-            "stars": 10912,
+            "stars": 10918,
             "topics": [
               "awesome",
               "awesome-list",
@@ -784,10 +784,10 @@
             "language": null,
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T11:28:53Z",
-            "open_issues": 124,
+            "open_issues": 128,
             "owner": "meirwah",
             "repo": "awesome-incident-response",
-            "stars": 9623,
+            "stars": 9630,
             "topics": [
               "awesome",
               "awesome-list",
@@ -871,7 +871,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T10:05:39.317Z",
+    "last_updated": "2026-12-02T16:57:45.310Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated sources of indicators of compromise, detection signatures and IOC tools.",
@@ -883,7 +883,7 @@
       "open_issues": 14,
       "owner": "sroberts",
       "repo": "awesome-iocs",
-      "stars": 1038,
+      "stars": 1039,
       "topics": [
         "awesome",
         "awesome-list",
